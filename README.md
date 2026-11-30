@@ -291,7 +291,7 @@ All benches use Verilator 5 (tested with 5.020).
 
 * Atari System 2 core: RetroShrimp, GPL-2.0-or-later (core RTL) / GPL-3.0-or-later
   as a whole. See the MiSTer core's README for its full credits (DEC T-11 core,
-  slapstic, video, LETA, audio chain).
+  slapstic, video, LETA, audio chain). Tang Nano 20K port by Dan MacDonald.
 * NanoDeco Tang Nano 20K board layer (flash loader, menu, video/HDMI structure,
   pin-out, PLL setup, bitstream packer wrapper): Dan MacDonald, GPL-3.0.
 * From [UzeTang](https://github.com/danboid/UzeTang), GPL-3.0: `hdmi_lite.v`,
