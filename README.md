@@ -4,9 +4,11 @@ NanoSys2 is a port of RetroShrimp's
 [Atari System 2 MiSTer core](https://github.com/MiSTer-devel/Arcade-AtariSystem2_MiSTer)
 to the Sipeed Tang Nano 20K, playing **Paperboy**, **720 Degrees**, **APB**,
 **Super Sprint** and **Championship Sprint**. It uses the board layer of
-Dan MacDonald's [NanoDeco](https://github.com/danboid/nanodeco): the same SNES
-controller pins, the same menu, ROMs loaded from the on-board SPI flash, and
-HDMI output with sound plus the on-board speaker amplifier.
+[NanoDeco](https://github.com/danboid/nanodeco): the same SNES controller pins,
+the same menu, ROMs loaded from the on-board SPI flash, and HDMI output with sound plus
+the on-board speaker amplifier.
+
+NanoSys2 uses the integrated flash memory of the Nano so no micro SD card is required.
 
 <img src="Paperboy-cab.jpg" alt="Paperboy cabinet" />
 
