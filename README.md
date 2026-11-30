@@ -8,6 +8,10 @@ Dan MacDonald's [NanoDeco](https://github.com/danboid/nanodeco): the same SNES
 controller pins, the same menu, ROMs loaded from the on-board SPI flash, and
 HDMI output with sound plus the on-board speaker amplifier.
 
+<img src="Paperboy-cab.jpg" alt="Paperboy cabinet" />
+
+<img src="Paperboy-pcb.jpg" alt="Paperboy PCB" />
+
 ## Quick start
 
 You need Python 3, [openFPGALoader](https://github.com/trabucayre/openFPGALoader)
