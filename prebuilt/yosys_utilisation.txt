@@ -1,0 +1,48 @@
+
+72. Printing statistics.
+
+=== nanosys2 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+    17968 wires
+    40206 wire bits
+    17968 public wires
+    40206 public wire bits
+       32 ports
+       86 port bits
+    22633 cells
+      115   $scopeinfo
+     4076   ALU
+        1   CLKDIV
+      451   DFF
+       34   DFFC
+      554   DFFCE
+     2629   DFFE
+       16   DFFN
+        3   DFFP
+       27   DFFPE
+      391   DFFR
+     2077   DFFRE
+       50   DFFS
+      262   DFFSE
+       20   DPB
+       17   DPX9B
+        1   GND
+        4   IBUF
+       32   IOBUF
+      172   LUT1
+     2626   LUT2
+     4079   LUT3
+     4855   LUT4
+       15   MULT18X18
+       50   OBUF
+        3   OSER10
+       57   RAM16SDP4
+        2   SDPX9B
+        2   SP
+        5   SPX9
+        4   TLVDS_OBUF
+        1   VCC
+        2   rPLL
+

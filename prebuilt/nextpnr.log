@@ -1,0 +1,601 @@
+Info: Using uarch 'gowin' for device 'GW2AR-LV18QN88C8/I7'
+
+Info: Reading constraints...
+Info: Create constant nets...
+Info: Modify LUTs...
+Info: Pack IOBs...
+Info: Pack I3C IOs...
+Info: Pack MIPI IOs...
+Info: Pack diff IOBs...
+Info: Pack FFs into IO cells...
+Info: Pack IODELAY...
+Info: Pack Input Edge Monitors...
+Info: Pack IO logic...
+Info: Pack DESER16 logic...
+Info: Pack GSR...
+Info: Pack HCLK cells...
+Info: Pack DLLDLYs...
+Info: Pack wide LUTs...
+Info: Packed MUX2_LUT8:0, MUX2_LU7:0, MUX2_LUT6:0, MUX2_LUT5:0
+Info: Pack ALUs...
+Info: Pack SSRAMs...
+Info: Constrained 2890 LUTFF pairs.
+Info: Pack PLL...
+Info: Pack ADC...
+Info: Pack BSRAMs...
+Info: Pack DSP...
+Info: Pack INV...
+Info: Pack buffered nets...
+Info: Pack EMCU and UserFlash cells...
+Info: Pack UserFlash cells...
+Info: Pack DQCE cells...
+Info: Pack DCS cells...
+Info: Checksum: 0xd4a075cf
+
+Info: Device utilisation:
+Info: 	                 VCC:       1/      1   100%
+Info: 	                 IOB:      54/    384    14%
+Info: 	                LUT4:   17092/  20736    82%
+Info: 	            IOLOGICI:       0/    384     0%
+Info: 	            IOLOGICO:       3/    384     0%
+Info: 	           MUX2_LUT5:       0/  10368     0%
+Info: 	           MUX2_LUT6:       0/   5184     0%
+Info: 	           MUX2_LUT7:       0/   2592     0%
+Info: 	           MUX2_LUT8:       0/   2592     0%
+Info: 	                 ALU:    4904/  15552    31%
+Info: 	                 GND:       1/      1   100%
+Info: 	                 DFF:    6836/  15552    43%
+Info: 	           RAM16SDP4:      57/    648     8%
+Info: 	               BSRAM:      46/     46   100%
+Info: 	              ALU54D:       0/     24     0%
+Info: 	     MULTADDALU18X18:       0/     24     0%
+Info: 	        MULTALU18X18:       0/     24     0%
+Info: 	        MULTALU36X18:       0/     24     0%
+Info: 	           MULT36X36:       0/     12     0%
+Info: 	           MULT18X18:      15/     48    31%
+Info: 	             MULT9X9:       0/     96     0%
+Info: 	              PADD18:       0/     48     0%
+Info: 	               PADD9:       0/     96     0%
+Info: 	                 GSR:       1/      1   100%
+Info: 	                 OSC:       0/      1     0%
+Info: 	                rPLL:       2/      2   100%
+Info: 	                BUFG:       1/     24     4%
+Info: 	                DQCE:       0/     24     0%
+Info: 	                 DCS:       0/      8     0%
+Info: 	               DHCEN:       0/     24     0%
+Info: 	              CLKDIV:       1/      8    12%
+Info: 	             CLKDIV2:       0/     16     0%
+
+Info: Running custom HCLK placer...
+Info: Placed 0 cells based on constraints.
+Info: Creating initial analytic placement for 15922 cells, random placement wirelen = 934899.
+Info:     at initial placer iter 0, wirelen = 11663
+Info:     at initial placer iter 1, wirelen = 9963
+Info:     at initial placer iter 2, wirelen = 9605
+Info:     at initial placer iter 3, wirelen = 9627
+Info: Running main analytical placer, max placement attempts per cell = 26479183.
+Info:     at iteration #1, type ALL: wirelen solved = 9515, spread = 250066, legal = 480080; time = 21.79s
+Info:     at iteration #2, type ALL: wirelen solved = 21685, spread = 162495, legal = 544164; time = 54.81s
+Info:     at iteration #3, type ALL: wirelen solved = 26488, spread = 141599, legal = 483154; time = 33.34s
+Info:     at iteration #4, type ALL: wirelen solved = 31790, spread = 138531, legal = 460540; time = 37.80s
+Info:     at iteration #5, type ALL: wirelen solved = 37262, spread = 132172, legal = 419062; time = 26.72s
+Info:     at iteration #6, type ALL: wirelen solved = 41583, spread = 134783, legal = 423059; time = 25.77s
+Info:     at iteration #7, type ALL: wirelen solved = 46324, spread = 126974, legal = 403453; time = 38.01s
+Info:     at iteration #8, type ALL: wirelen solved = 52005, spread = 137609, legal = 371340; time = 30.75s
+Info:     at iteration #9, type ALL: wirelen solved = 54988, spread = 128494, legal = 361463; time = 30.88s
+Info:     at iteration #10, type ALL: wirelen solved = 61488, spread = 119331, legal = 317993; time = 29.42s
+Info:     at iteration #11, type ALL: wirelen solved = 63169, spread = 122012, legal = 326220; time = 23.43s
+Info:     at iteration #12, type ALL: wirelen solved = 68049, spread = 123713, legal = 318506; time = 27.96s
+Info:     at iteration #13, type ALL: wirelen solved = 72058, spread = 125213, legal = 294920; time = 22.63s
+Info:     at iteration #14, type ALL: wirelen solved = 75468, spread = 126901, legal = 270696; time = 20.38s
+Info:     at iteration #15, type ALL: wirelen solved = 80964, spread = 121315, legal = 263349; time = 19.99s
+Info:     at iteration #16, type ALL: wirelen solved = 81523, spread = 136419, legal = 233111; time = 22.52s
+Info:     at iteration #17, type ALL: wirelen solved = 83765, spread = 133491, legal = 212248; time = 17.16s
+Info:     at iteration #18, type ALL: wirelen solved = 83126, spread = 119476, legal = 224384; time = 23.16s
+Info:     at iteration #19, type ALL: wirelen solved = 91678, spread = 136533, legal = 224097; time = 36.91s
+Info:     at iteration #20, type ALL: wirelen solved = 96043, spread = 131882, legal = 233710; time = 26.58s
+Info:     at iteration #21, type ALL: wirelen solved = 103092, spread = 148667, legal = 223368; time = 29.07s
+Info:     at iteration #22, type ALL: wirelen solved = 104996, spread = 141679, legal = 221075; time = 19.70s
+Info: HeAP Placer Time: 630.71s
+Info:   of which solving equations: 35.56s
+Info:   of which spreading cells: 2.95s
+Info:   of which strict legalisation: 586.88s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 269, wirelen = 212248
+Info:   at iteration #5: temp = 0.000000, timing cost = 124, wirelen = 137269
+Info:   at iteration #10: temp = 0.000000, timing cost = 78, wirelen = 122966
+Info:   at iteration #15: temp = 0.000000, timing cost = 82, wirelen = 117469
+Info:   at iteration #20: temp = 0.000000, timing cost = 70, wirelen = 113793
+Info:   at iteration #25: temp = 0.000000, timing cost = 67, wirelen = 110568
+Info:   at iteration #30: temp = 0.000000, timing cost = 69, wirelen = 109387
+Info:   at iteration #35: temp = 0.000000, timing cost = 69, wirelen = 108879
+Info:   at iteration #40: temp = 0.000000, timing cost = 69, wirelen = 108735
+Info:   at iteration #42: temp = 0.000000, timing cost = 69, wirelen = 108703 
+Info: SA placement time 159.67s
+
+Info: Max frequency for clock     'clk_pixel': 105.92 MHz (PASS at 33.00 MHz)
+Info: Max frequency for clock 'audio_rom.clk': 73.66 MHz (PASS at 33.00 MHz)
+
+Info: Max delay posedge audio_rom.clk -> posedge clk_pixel    : 0.87 ns
+Info: Max delay posedge clk_pixel     -> posedge audio_rom.clk: 0.27 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 39 endpoint(s)
+Info:          + represents [1,39) endpoint(s)
+Info: [ 16727,  17393) |+
+Info: [ 17393,  18059) |+
+Info: [ 18059,  18725) |+
+Info: [ 18725,  19391) |+
+Info: [ 19391,  20057) |*+
+Info: [ 20057,  20723) |****+
+Info: [ 20723,  21389) |*****+
+Info: [ 21389,  22055) |****+
+Info: [ 22055,  22721) |*******+
+Info: [ 22721,  23387) |*****+
+Info: [ 23387,  24053) |*******+
+Info: [ 24053,  24719) |******+
+Info: [ 24719,  25385) |*******+
+Info: [ 25385,  26051) |*********+
+Info: [ 26051,  26717) |*********+
+Info: [ 26717,  27383) |********** 
+Info: [ 27383,  28049) |**************+
+Info: [ 28049,  28715) |***************+
+Info: [ 28715,  29381) |*************+
+Info: [ 29381,  30047) |************************************************************ 
+Info: Checksum: 0x6e737335
+Info: Routing globals...
+Info:     'u_pll.clk27' net was routed.
+Info:     'clk_tmds' net was routed using global resources only.
+Info:     'clk_pixel' net was routed using global resources only.
+Info:     'audio_rom.clk' net was routed using global resources only.
+Info:     'clk_sdram' net was routed using global resources only.
+Info:     'bus_addr[2]' is routed using segments.
+Info:     'bus_addr[1]' is routed using segments.
+Info:     'bus_addr[8]' is routed using segments.
+Info:     'bus_addr[3]' is routed using segments.
+Info:     'bus_addr[11]' is routed using segments.
+Info:     'sound_bus.tms_clk_hi_LUT3_I0_F[0]' is routed using segments.
+Info:     'u_loader.ioctl_wr_LUT2_I0_F_LUT4_I3_F[1]' is routed using segments.
+Info:     'sound_bus.u_pokey1.n234_o_LUT2_I1_F_LUT2_I0_F' is routed using segments.
+Info:     'bus_addr[6]' is routed using segments.
+Info:     'sound_bus.u_jt51.am_DFFE_Q_7_D_DFFCE_D_Q_DFFCE_D_Q_DFFCE_D_Q_DFFCE_D_Q_DFFCE_D_Q_DFFCE_D_Q_DFFCE_D_Q_DFFCE_D_Q_LUT4_I0_F_LUT4_F_I1[2]' is routed using segments.
+Info:     'video_render.x_pending_LUT2_I0_I1_LUT3_I1_F_LUT2_I1_F[2]' is routed using segments.
+Info:     'u_audio_mix.busy_LUT4_I0_1_F_LUT4_F_I3[1]' is routed using segments.
+Info:     'sound_bus.u_tms5220.ju[2]' is routed using segments.
+Info:     'sound_bus.u_tms5220.x_r1.0.2_RAD' is routed using segments.
+Info:     'u_loader.ioctl_wr_LUT4_I0_F_LUT2_I1_F[2]' is routed using segments.
+Info:     'arom_addr_DFFE_Q_13_D_LUT3_I2_F_LUT4_I3_F[0]' is routed using segments.
+Info:     'c0_share.a_addr[5]' is routed using segments.
+Info:     'cpu.bus_data[4]' is routed using segments.
+Info:     'cpu.bus_data[5]' is routed using segments.
+Info:     'sound_bus.u_jt51.u_mmr.ch_din[0]' is routed using segments.
+Info:     'sound_bus.u_jt51.u_mmr.ch_din[5]' is routed using segments.
+Info:     'sound_bus.ym_wr_a0_LUT3_I1_F_LUT3_F_I2_LUT4_I1_F_DFFCE_CE_1_Q[2]' is routed using segments.
+Info:     'bus_addr_DFFRE_Q_12_D_LUT4_F_I3_LUT4_F_I3_LUT4_F_I2_LUT2_I0_F[1]' is routed using segments.
+Info:     'bus_wdata_cpu_DFFRE_Q_1_D_LUT3_F_I1_LUT4_F_I3_LUT4_F_I3_LUT3_I2_I0_LUT3_I1_F[2]' is routed using segments.
+Info:     'u_audio_mix.busy_LUT4_I0_1_F_LUT4_F_I3_LUT4_I3_F_LUT3_I2_F[3]' is routed using segments.
+Info:     'sound_bus.ym_wr_a0_LUT3_I1_F_LUT3_F_I2_LUT4_I1_F_DFFCE_CE_1_Q[3]' is routed using segments.
+Info:     'u_loader.byte_in[1]' is routed using segments.
+Info:     'u_loader.error_LUT3_I1_F[1]' is routed using segments.
+Info:     'sound_bus.tms_clk_hi_LUT3_I0_F_LUT2_I1_F[1]' is routed using segments.
+Info:     'bus_addr[4]' is routed using segments.
+Info:     'sdram_ctrl.we_l_DFFE_Q_D_LUT2_I1_F_LUT4_I3_F' is routed using segments.
+Info:     'sound_bus.u_pokey2.n234_o_LUT2_I1_F_LUT2_I0_F' is routed using segments.
+Info:     'u_video.u_hdmi.f_wr_LUT3_I1_F' is routed using segments.
+Info:     'u_video.u_hdmi.f_wr_LUT3_I1_I2_LUT3_I2_2_F' is routed using segments.
+Info:     'u_video.u_hdmi.f_wr_LUT3_I1_I2_LUT3_I2_1_F' is routed using segments.
+Info:     'u_video.u_hdmi.f_wr_LUT3_I1_I2_LUT3_I2_F' is routed using segments.
+Info:     'sound_bus.u_jt51.ams_VII_DFFE_Q_1_D_LUT4_F_I3_DFFCE_Q_CE_DFFCE_CE_Q[3]' is routed using segments.
+Info:     'sound_bus.u_jt51.u_mmr.ch_din[4]' is routed using segments.
+Info:     'sound_bus.u_jt51.u_mmr.ch_din[6]' is routed using segments.
+Info:     'u_pads.tmr_DFFR_Q_8_D_LUT3_F_I1_LUT2_I1_F[3]' is routed using segments.
+Info:     'bus_addr_DFFRE_Q_15_D_LUT3_F_I1_LUT4_F_I1[2]' is routed using segments.
+Info:     'u_video.areq_LUT2_I1_F[0]' is routed using segments.
+Info:     'sound_bus.u_tms5220.f_zero_LUT4_I0_1_I3[0]' is routed using segments.
+Info:     'sound_bus.tms_clk_hi_LUT3_I0_F_LUT2_I1_F[3]' is routed using segments.
+Info:     'sound_bus.u_cpu.n966_q_LUT3_I0_F_DFFCE_D_CE_DFFPE_CE_Q[1]' is routed using segments.
+Info:     'u_audio_mix.busy_LUT4_I0_F' is routed using segments.
+Info:     'sound_bus.u_cpu.n986_q_DFFRE_Q_CE_LUT2_F_I0_LUT3_I0_I1_LUT4_F_I0_LUT4_F_I2_LUT3_F_I2[0]' is routed using segments.
+Info:     'ac_sd_addr[3]' is routed using segments.
+Info:     'u_video.aack_LUT2_I1_F' is routed using segments.
+Info:     'u_audio_mix.busy_LUT4_I0_1_F_LUT4_F_I2[0]' is routed using segments.
+Info:     'p2[7]' is routed using segments.
+Info:     'sound_bus.u_jt51.u_op.phaselo_XI_DFFE_Q_2_D_LUT2_F_I0_ALU_SUM_COUT_ALU_CIN_SUM_LUT2_I0_F[0]' is routed using segments.
+Info:     'sound_bus.u_jt51.u_op.phaselo_XI_DFFE_Q_2_D_LUT2_F_I0_ALU_SUM_COUT_ALU_CIN_COUT_ALU_CIN_SUM_LUT2_I0_F[0]' is routed using segments.
+Info:     'sound_bus.u_tms5220.x_r1.0.3_DO_2_LUT3_F_I1_LUT1_I0_F' is routed using segments.
+Info:     'ioctl_addr_DFFRE_Q_1_D_LUT3_F_I2[0]' is routed using segments.
+Info:     'c0_share.a_addr[4]' is routed using segments.
+Info:     'bus_addr[9]' is routed using segments.
+Info:     'bus_addr[7]' is routed using segments.
+Info:     'snd_icache.state_DFF_Q_2_D_LUT4_F_I1_LUT4_I3_F' is routed using segments.
+Info:     'u_video.u_hdmi.hdr_DFFRE_Q_D_LUT4_F_I3_LUT4_I3_F_LUT2_I1_F[0]' is routed using segments.
+Info:     'u_video.u_hdmi.aif_sent_LUT3_I0_F[0]' is routed using segments.
+Info:     'u_audio_mix.busy_LUT3_I0_1_I2[1]' is routed using segments.
+Info:     'u_video.u_hdmi.mode[3]' is routed using segments.
+Info:     'bus_addr_DFFRE_Q_15_D_LUT3_F_I1_LUT4_F_I1_LUT4_F_I2[3]' is routed using segments.
+Info:     'bus_wdata_cpu_DFFRE_Q_15_D_LUT4_F_I2_LUT4_F_I3_LUT2_I0_F_LUT4_F_I3[0]' is routed using segments.
+Info:     'pad1_DFFRE_Q_CE_LUT4_F_I2[3]' is routed using segments.
+Info:     'sound_bus.u_tms5220.m_PC_DFFRE_Q_1_D_LUT2_F_I0_LUT3_I0_1_F[0]' is routed using segments.
+Info:     'u_loader.rcnt_DFFRE_Q_D_LUT2_I1_F_LUT4_F_I2_LUT3_I2_F_LUT3_I2_F' is routed using segments.
+Info:     'bus_addr[10]' is routed using segments.
+Info:     'sound_bus.u_tms5220.tmp_k[4]_DFFSE_Q_1_D_LUT2_F_I0_LUT3_I1_F_LUT4_F_I3_LUT3_F_I1_LUT3_I1_F_LUT4_I3_F_LUT4_F_2_I3_LUT4_F_I2_LUT2_F_I1_LUT2_I0_F_LUT4_I3_F_LUT4_F_1_I1_LUT4_I2_F_LUT4_I3_F_LUT3_F_1_I1_LUT3_I1_I0_LUT3_I1_F_LUT4_I2_F_LUT2_F_I1[0]' is routed using segments.
+Info:     'sound_bus.u_tms5220.banks[0].mem_DFFE_Q_10_D_LUT3_F_I2[1]' is routed using segments.
+Info:     'sound_bus.u_tms5220.banks[3].mem_DFFE_Q_12_D_LUT3_F_I1_LUT3_F_I2_LUT3_I2_F_ALU_SUM_CIN_ALU_COUT_SUM_ALU_SUM_COUT_ALU_CIN_SUM_ALU_I1_2_CIN_ALU_COUT_SUM_ALU_SUM_COUT_ALU_CIN_SUM[1]' is routed using segments.
+Info:     'sound_bus.u_tms5220.banks[3].mem_DFFE_Q_12_D_LUT3_F_I1_LUT3_F_I2_LUT3_F_1_I2_LUT3_I2_F_LUT3_I2_F[1]' is routed using segments.
+Info:     'sound_bus.u_tms5220.tmp_k[4]_DFFSE_Q_1_D_LUT2_F_I0_LUT3_I1_F_LUT4_F_I3_LUT3_F_I1_LUT3_I1_F_LUT4_I3_F_LUT4_F_2_I3_LUT4_F_I2_LUT2_F_I1_LUT2_I0_F_LUT4_I3_F_LUT4_F_1_I1_LUT4_I2_F_LUT4_I3_F_LUT3_F_1_I1_LUT3_I1_I0_LUT3_I1_F_LUT4_I2_F_LUT2_F_I1_LUT2_I1_F_LUT4_I2_I1[0]' is routed using segments.
+Info:     'u_loader.left_DFFE_Q_10_D_LUT4_F_I3[2]' is routed using segments.
+Info:     'sound_bus.u_cpu.n986_q_DFFRE_Q_RESET_LUT2_F_I0_LUT4_I0_I3_LUT4_F_I3_ALU_SUM_COUT_ALU_CIN_COUT_ALU_CIN_COUT_ALU_CIN_I0_LUT4_F_I3_LUT2_I1_F_LUT3_I2_F_DFFCE_D_Q[0]' is routed using segments.
+Info:     'loader_writer.mst_DFFRE_Q_D_LUT2_I1_F' is routed using segments.
+Info:     'u_audio_mix.busy_LUT4_I0_1_F_LUT4_I2_F[1]' is routed using segments.
+Info:     'sound_bus.u_cpu.n966_q_LUT3_I0_F_DFFCE_D_CE_DFFPE_CE_Q_LUT4_I0_I2_LUT4_F_I3_LUT3_F_I2_LUT4_F_I3[0]' is routed using segments.
+Info:     'sound_bus.u_cpu.n970_q_LUT4_I1_I3_LUT4_I3_F_LUT3_I2_I0_LUT2_F_I1_LUT3_I1_I2_LUT4_F_I1[0]' is routed using segments.
+Info:     'run_DFF_Q_D_LUT3_F_I2_LUT3_F_I2_LUT2_I1_F_LUT2_F_I1_LUT4_I2_I3_LUT3_F_I2_LUT3_F_I2_LUT2_I1_F_LUT2_I1_F[1]' is routed using segments.
+Info:     'rom_loaded_LUT2_I0_F' is routed using segments.
+Info:     'cpu_icache.valid_q_DFFRE_Q_14_D_LUT3_F_I2_LUT3_F_I2_LUT3_I2_F_ALU_SUM_CIN_ALU_COUT_SUM[0]' is routed using segments.
+
+Info: Routing..
+Info: Setting up routing queue.
+Info: Routing 70707 arcs.
+Info:            |   (re-)routed arcs  |   delta    | remaining|       time spent     |
+Info:    IterCnt |  w/ripup   wo/ripup |  w/r  wo/r |      arcs| batch(sec) total(sec)|
+Info:       1000 |        4        995 |    4   995 |     69713|       2.82       2.82|
+Info:       2000 |        9       1990 |    5   995 |     68718|       1.64       4.46|
+Info:       3000 |       25       2974 |   16   984 |     67734|       1.44       5.90|
+Info:       4000 |       49       3950 |   24   976 |     66768|       1.34       7.24|
+Info:       5000 |       91       4873 |   42   923 |     65835|       0.99       8.23|
+Info:       6000 |      121       5778 |   30   905 |     64872|       0.99       9.23|
+Info:       7000 |      149       6616 |   28   838 |     63909|       1.22      10.44|
+Info:       8000 |      158       7340 |    9   724 |     62919|       0.79      11.23|
+Info:       9000 |      171       8071 |   13   731 |     61933|       0.82      12.05|
+Info:      10000 |      178       8749 |    7   678 |     60940|       0.72      12.77|
+Info:      11000 |      186       9370 |    8   621 |     59951|       0.60      13.37|
+Info:      12000 |      192      10072 |    6   702 |     58957|       0.59      13.96|
+Info:      13000 |      195      11002 |    3   930 |     57962|       0.76      14.72|
+Info:      14000 |      198      11941 |    3   939 |     56965|       1.15      15.87|
+Info:      15000 |      199      12912 |    1   971 |     55966|       1.27      17.14|
+Info:      16000 |      199      13862 |    0   950 |     54966|       1.07      18.21|
+Info:      17000 |      200      14816 |    1   954 |     53967|       1.11      19.32|
+Info:      18000 |      202      15781 |    2   965 |     52969|       1.44      20.76|
+Info:      19000 |      205      16738 |    3   957 |     51972|       1.38      22.14|
+Info:      20000 |      208      17701 |    3   963 |     50976|       1.24      23.39|
+Info:      21000 |      209      18654 |    1   953 |     49977|       1.21      24.59|
+Info:      22000 |      211      19609 |    2   955 |     48979|       1.21      25.80|
+Info:      23000 |      214      20563 |    3   954 |     47982|       1.30      27.10|
+Info:      24000 |      218      21527 |    4   964 |     46989|       1.69      28.79|
+Info:      25000 |      222      22479 |    4   952 |     45994|       1.40      30.19|
+Info:      26000 |      226      23437 |    4   958 |     44998|       1.48      31.67|
+Info:      27000 |      235      24384 |    9   947 |     44015|       1.37      33.05|
+Info:      28000 |      241      25343 |    6   959 |     43021|       1.85      34.89|
+Info:      29000 |      251      26286 |   10   943 |     42032|       1.88      36.78|
+Info:      30000 |      256      27234 |    5   948 |     41037|       1.78      38.56|
+Info:      31000 |      260      28192 |    4   958 |     40044|       2.24      40.80|
+Info:      32000 |      274      29131 |   14   939 |     39063|       2.19      42.99|
+Info:      33000 |      295      30073 |   21   942 |     38137|       1.81      44.80|
+Info:      34000 |      309      31016 |   14   943 |     37156|       2.70      47.50|
+Info:      35000 |      327      31960 |   18   944 |     36179|       2.21      49.71|
+Info:      36000 |      339      32911 |   12   951 |     35191|       2.49      52.19|
+Info:      37000 |      350      33859 |   11   948 |     34206|       2.60      54.80|
+Info:      38000 |      372      34810 |   22   951 |     33234|       2.28      57.08|
+Info:      39000 |      386      35761 |   14   951 |     32264|       2.13      59.21|
+Info:      40000 |      406      36690 |   20   929 |     31285|       1.78      60.99|
+Info:      41000 |      421      37637 |   15   947 |     30307|       2.18      63.16|
+Info:      42000 |      451      38572 |   30   935 |     29342|       1.76      64.93|
+Info:      43000 |      478      39502 |   27   930 |     28387|       2.26      67.19|
+Info:      44000 |      496      40441 |   18   939 |     27413|       1.98      69.17|
+Info:      45000 |      524      41379 |   28   938 |     26449|       2.51      71.68|
+Info:      46000 |      561      42294 |   37   915 |     25509|       1.82      73.50|
+Info:      47000 |      599      43218 |   38   924 |     24565|       2.31      75.81|
+Info:      48000 |      635      44135 |   36   917 |     23610|       2.62      78.43|
+Info:      49000 |      688      45044 |   53   909 |     22670|       3.04      81.48|
+Info:      50000 |      738      45960 |   50   916 |     21736|       2.60      84.08|
+Info:      51000 |      781      46878 |   43   918 |     20787|       2.76      86.84|
+Info:      52000 |      827      47791 |   46   913 |     19841|       2.75      89.60|
+Info:      53000 |      878      48701 |   51   910 |     18903|       3.18      92.78|
+Info:      54000 |      941      49597 |   63   896 |     18006|       3.19      95.97|
+Info:      55000 |     1051      50455 |  110   858 |     17188|       4.57     100.54|
+Info:      56000 |     1122      51344 |   71   889 |     16281|       3.09     103.62|
+Info:      57000 |     1207      52233 |   85   889 |     15384|       3.53     107.16|
+Info:      58000 |     1290      53104 |   83   871 |     14496|       3.78     110.94|
+Info:      59000 |     1383      53980 |   93   876 |     13620|       3.33     114.27|
+Info:      60000 |     1485      54840 |  102   860 |     12768|       3.22     117.49|
+Info:      61000 |     1582      55706 |   97   866 |     11891|       4.13     121.62|
+Info:      62000 |     1712      56544 |  130   838 |     11078|       3.89     125.51|
+Info:      63000 |     1826      57402 |  114   858 |     10241|       3.31     128.82|
+Info:      64000 |     1975      58217 |  149   815 |      9465|       4.43     133.25|
+Info:      65000 |     2127      59031 |  152   814 |      8721|       3.96     137.21|
+Info:      66000 |     2291      59835 |  164   804 |      7941|       4.38     141.58|
+Info:      67000 |     2441      60659 |  150   824 |      7191|       3.21     144.80|
+Info:      68000 |     2648      61417 |  207   758 |      6476|       4.07     148.87|
+Info:      69000 |     2829      62204 |  181   787 |      5738|       3.57     152.45|
+Info:      70000 |     3011      62993 |  182   789 |      5039|       4.56     157.00|
+Info:      71000 |     3237      63737 |  226   744 |      4351|       4.22     161.22|
+Info:      72000 |     3462      64492 |  225   755 |      3666|       4.07     165.30|
+Info:      73000 |     3688      65240 |  226   748 |      2988|       3.96     169.26|
+Info:      74000 |     3890      66010 |  202   770 |      2242|       3.60     172.86|
+Info:      75000 |     4114      66761 |  224   751 |      1570|       3.92     176.77|
+Info:      76000 |     4354      67499 |  240   738 |       926|       6.02     182.79|
+Info:      77000 |     4580      68250 |  226   751 |       292|       6.61     189.40|
+Info:      77495 |     4728      68585 |  148   335 |         0|       3.01     192.41|
+Info: Routing complete.
+Info: Router1 time 192.41s
+Info: Checksum: 0xe528be81
+
+Info: Critical path report for clock 'clk_pixel' (posedge -> posedge):
+Info:       type curr  total name
+Info:   clk-to-q  2.26  2.26 Source u_video.fontrom.0.0.DO1
+Info:    routing  0.38  2.64 Net u_video.font_q[1] (43,45) -> (43,44)
+Info:                          Sink u_video.s2_bar_LUT4_I1_I3_LUT4_F.I2
+Info:                          Defined in:
+Info:                               /home/claude/port/src/tang_video.v:151.12-151.18
+Info:      logic  0.46  3.10 Source u_video.s2_bar_LUT4_I1_I3_LUT4_F.F
+Info:    routing  0.00  3.10 Net u_video.s2_bar_LUT4_I1_I3[2] (43,44) -> (43,44)
+Info:                          Sink u_video.s2_bar_LUT4_I1.I2
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.46  3.56 Source u_video.s2_bar_LUT4_I1.F
+Info:    routing  0.47  4.04 Net u_video.s2_bar_LUT4_I1_F[3] (43,44) -> (43,41)
+Info:                          Sink u_video.menu_s_LUT4_I0.I3
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.37  4.41 Source u_video.menu_s_LUT4_I0.F
+Info:    routing  0.14  4.55 Net u_video.menu_s_LUT4_I0_F[1] (43,41) -> (43,41)
+Info:                          Sink u_video.linebuf.0.3_DOB_4_LUT4_I2_F_LUT2_I0_F_LUT4_F.I3
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.37  4.92 Source u_video.linebuf.0.3_DOB_4_LUT4_I2_F_LUT2_I0_F_LUT4_F.F
+Info:    routing  0.14  5.06 Net u_video.linebuf.0.3_DOB_4_LUT4_I2_F_LUT2_I0_F[1] (43,41) -> (43,41)
+Info:                          Sink u_video.u_hdmi.c2.n1d_ALU_SUM_I1_LUT4_F.I1
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.57  5.63 Source u_video.u_hdmi.c2.n1d_ALU_SUM_I1_LUT4_F.F
+Info:    routing  0.24  5.87 Net u_video.u_hdmi.c2.n1d_ALU_SUM_I1 (43,41) -> (44,41)
+Info:                          Sink u_video.u_hdmi.c2.n1d_ALU_SUM.I1
+Info:      logic  0.57  6.43 Source u_video.u_hdmi.c2.n1d_ALU_SUM.COUT
+Info:    routing  0.00  6.43 Net u_video.u_hdmi.c2.n1d_ALU_SUM_COUT (44,41) -> (44,41)
+Info:                          Sink u_video.u_hdmi.c2.n1d_ALU_SUM_2.CIN
+Info:                          Defined in:
+Info:                               /home/claude/port/src/hdmi_lite.v:411.33-411.78
+Info:                               /share/gowin/arith_map.v:57.7-63.5
+Info:                               /share/gowin/cells_sim.v:1033.25-1033.29
+Info:      logic  0.04  6.47 Source u_video.u_hdmi.c2.n1d_ALU_SUM_2.COUT
+Info:    routing  0.00  6.47 Net u_video.u_hdmi.c2.n1d_ALU_SUM_2_COUT (44,41) -> (44,41)
+Info:                          Sink u_video.u_hdmi.c2.n1_ALU_SUM_3.CIN
+Info:                          Defined in:
+Info:                               /home/claude/port/src/hdmi_lite.v:411.33-411.78
+Info:                               /share/gowin/arith_map.v:57.7-63.5
+Info:                               /share/gowin/cells_sim.v:1033.25-1033.29
+Info:      logic  0.47  6.94 Source u_video.u_hdmi.c2.n1_ALU_SUM_3.SUM
+Info:    routing  0.17  7.11 Net u_video.u_hdmi.c2.cnt_DFFRE_Q_2_D_LUT3_F_I2_ALU_SUM_COUT_ALU_CIN_I0_LUT4_F_I2[1] (44,41) -> (44,42)
+Info:                          Sink u_video.u_hdmi.c2.cnt_DFFRE_Q_2_D_LUT3_F_I2_ALU_SUM_COUT_ALU_CIN_I0_LUT4_F_I2_ALU_SUM.I1
+Info:                          Defined in:
+Info:                               /home/claude/port/src/hdmi_lite.v:411.27-411.30
+Info:      logic  0.57  7.68 Source u_video.u_hdmi.c2.cnt_DFFRE_Q_2_D_LUT3_F_I2_ALU_SUM_COUT_ALU_CIN_I0_LUT4_F_I2_ALU_SUM.SUM
+Info:    routing  0.17  7.84 Net u_video.u_hdmi.c2.cnt_DFFRE_Q_2_D_LUT3_F_I2_ALU_SUM_COUT_ALU_CIN_I0_LUT4_F_I2[2] (44,42) -> (44,43)
+Info:                          Sink u_video.u_hdmi.c2.cnt_DFFRE_Q_2_D_LUT3_F_I2_ALU_SUM_COUT_ALU_CIN_I0_LUT4_F_I2_ALU_I0.I0
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.55  8.39 Source u_video.u_hdmi.c2.cnt_DFFRE_Q_2_D_LUT3_F_I2_ALU_SUM_COUT_ALU_CIN_I0_LUT4_F_I2_ALU_I0.COUT
+Info:    routing  0.00  8.39 Net u_video.u_hdmi.c2.cnt_DFFRE_Q_2_D_LUT3_F_I2_ALU_SUM_COUT_ALU_CIN_I0_LUT4_F_I2_ALU_I0_TAIL_ALULC (44,43) -> (44,43)
+Info:                          Sink u_video.u_hdmi.c2.cnt_DFFRE_Q_2_D_LUT3_F_I2_ALU_SUM_COUT_ALU_CIN_I0_LUT4_F_I2_ALU_I0_TAIL_ALULC.CIN
+Info:      logic  0.47  8.86 Source u_video.u_hdmi.c2.cnt_DFFRE_Q_2_D_LUT3_F_I2_ALU_SUM_COUT_ALU_CIN_I0_LUT4_F_I2_ALU_I0_TAIL_ALULC.SUM
+Info:    routing  0.40  9.26 Net u_video.u_hdmi.c2.cnt_DFFRE_Q_2_D_LUT3_F_I2_ALU_SUM_COUT_ALU_CIN_I0_LUT4_F_I2_ALU_I0_COUT (44,43) -> (44,46)
+Info:                          Sink u_video.u_hdmi.c2.cnt_DFFRE_Q_2_D_LUT3_F_I2_ALU_SUM_COUT_ALU_CIN_I0_LUT4_F_I2_ALU_I0_COUT_LUT4_I3.I3
+Info:                          Defined in:
+Info:                               /home/claude/port/src/hdmi_lite.v:432.62-432.69
+Info:                               /share/gowin/arith_map.v:57.7-63.5
+Info:                               /share/gowin/cells_sim.v:1033.25-1033.29
+Info:      logic  0.37  9.63 Source u_video.u_hdmi.c2.cnt_DFFRE_Q_2_D_LUT3_F_I2_ALU_SUM_COUT_ALU_CIN_I0_LUT4_F_I2_ALU_I0_COUT_LUT4_I3.F
+Info:    routing  0.40  10.04 Net u_video.u_hdmi.c2.cnt_DFFRE_Q_2_D_LUT3_F_I2_ALU_SUM_COUT_ALU_CIN_I0_LUT4_F_I2_ALU_I0_COUT_LUT4_I3_F[1] (44,46) -> (45,47)
+Info:                          Sink u_video.u_hdmi.c2.q_DFF_Q_D_LUT4_F_I3_LUT4_F.I3
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.37  10.41 Source u_video.u_hdmi.c2.q_DFF_Q_D_LUT4_F_I3_LUT4_F.F
+Info:    routing  0.24  10.65 Net u_video.u_hdmi.c2.q_DFF_Q_D_LUT4_F_I3[3] (45,47) -> (45,47)
+Info:                          Sink u_video.u_hdmi.c2.q_DFF_Q_D_LUT4_F.I3
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.37  11.02 Source u_video.u_hdmi.c2.q_DFF_Q_D_LUT4_F.F
+Info:    routing  0.00  11.02 Net u_video.u_hdmi.c2.q_DFF_Q_D (45,47) -> (45,47)
+Info:                          Sink u_video.u_hdmi.c2.q_DFF_Q.D
+Info:      setup  0.04  11.05 Source u_video.u_hdmi.c2.q_DFF_Q.D
+Info: 8.30 ns logic, 2.75 ns routing
+
+Info: Critical path report for clock 'audio_rom.clk' (posedge -> posedge):
+Info:       type curr  total name
+Info:   clk-to-q  0.23  0.23 Source sound_bus.u_tms5220.new_k[1]_DFFRE_Q_1.Q
+Info:    routing  0.17  0.40 Net sound_bus.u_tms5220.new_k[1][3] (41,3) -> (41,3)
+Info:                          Sink sound_bus.u_tms5220.tmp_k[4]_DFFSE_Q_1_D_LUT2_F_I0_LUT3_I1_F_LUT4_F_I3_LUT3_F_I1_LUT3_I1_F_LUT4_I3_F_LUT4_F_2_I3_LUT4_I3_F_LUT2_F_I1_LUT4_F_1_I0_LUT2_I1_F_LUT4_I3_3.I0
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.55  0.95 Source sound_bus.u_tms5220.tmp_k[4]_DFFSE_Q_1_D_LUT2_F_I0_LUT3_I1_F_LUT4_F_I3_LUT3_F_I1_LUT3_I1_F_LUT4_I3_F_LUT4_F_2_I3_LUT4_I3_F_LUT2_F_I1_LUT4_F_1_I0_LUT2_I1_F_LUT4_I3_3.F
+Info:    routing  0.88  1.83 Net sound_bus.u_tms5220.tmp_k[4]_DFFSE_Q_1_D_LUT2_F_I0_LUT3_I1_F_LUT4_F_I3_LUT3_F_I1_LUT3_I1_F_LUT4_I3_F_LUT4_F_2_I3_LUT4_I3_F_LUT2_F_I1_LUT4_F_1_I0_LUT2_I1_F_LUT4_I3_3_F[3] (41,3) -> (44,6)
+Info:                          Sink sound_bus.u_tms5220.tmp_k[4]_DFFSE_Q_1_D_LUT2_F_I0_LUT3_I1_F_LUT4_F_I3_LUT3_F_I1_LUT3_I1_F_LUT4_I3_F_LUT4_F_2_I3_LUT4_I3_F_LUT2_F_I1_LUT4_F_1_I0_LUT2_I1_F_LUT4_I3_2_F_LUT4_I3_F_LUT4_I3_F_LUT4_F_I3_LUT4_F_1.I3
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.37  2.19 Source sound_bus.u_tms5220.tmp_k[4]_DFFSE_Q_1_D_LUT2_F_I0_LUT3_I1_F_LUT4_F_I3_LUT3_F_I1_LUT3_I1_F_LUT4_I3_F_LUT4_F_2_I3_LUT4_I3_F_LUT2_F_I1_LUT4_F_1_I0_LUT2_I1_F_LUT4_I3_2_F_LUT4_I3_F_LUT4_I3_F_LUT4_F_I3_LUT4_F_1.F
+Info:    routing  0.40  2.60 Net sound_bus.u_tms5220.tmp_k[4]_DFFSE_Q_1_D_LUT2_F_I0_LUT3_I1_F_LUT4_F_I3_LUT3_F_I1_LUT3_I1_F_LUT4_I3_F_LUT4_F_2_I3_LUT4_I3_F_LUT2_F_I1_LUT4_F_1_I0_LUT2_I1_F_LUT4_I3_2_F_LUT4_I3_F_LUT4_I3_F_LUT4_F_I3[3] (44,6) -> (46,7)
+Info:                          Sink sound_bus.u_tms5220.tmp_k[4]_DFFSE_Q_1_D_LUT2_F_I0_LUT3_I1_F_LUT4_F_I3_LUT3_F_I1_LUT3_I1_F_LUT4_I3_F_LUT4_F_2_I3_LUT4_I3_F_LUT2_F_I1_LUT4_F_1_I0_LUT2_I1_F_LUT4_I3_2_F_LUT4_I3_F_LUT4_I3_F_LUT4_F.I3
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.37  2.97 Source sound_bus.u_tms5220.tmp_k[4]_DFFSE_Q_1_D_LUT2_F_I0_LUT3_I1_F_LUT4_F_I3_LUT3_F_I1_LUT3_I1_F_LUT4_I3_F_LUT4_F_2_I3_LUT4_I3_F_LUT2_F_I1_LUT4_F_1_I0_LUT2_I1_F_LUT4_I3_2_F_LUT4_I3_F_LUT4_I3_F_LUT4_F.F
+Info:    routing  0.88  3.85 Net sound_bus.u_tms5220.tmp_k[4]_DFFSE_Q_1_D_LUT2_F_I0_LUT3_I1_F_LUT4_F_I3_LUT3_F_I1_LUT3_I1_F_LUT4_I3_F_LUT4_F_2_I3_LUT4_F_I2_LUT2_F_I1_LUT2_I0_F_LUT4_I3_F_LUT4_F_1_I1_LUT4_I2_F_LUT4_I3_F_LUT4_F_I2_LUT4_I2_F_LUT4_F_I1_LUT2_I1_2_F_LUT3_F_I1_LUT2_I1_F_LUT4_I1_F_LUT2_I1_F_LUT4_F_I3[1] (46,7) -> (49,15)
+Info:                          Sink sound_bus.u_tms5220.tmp_k[4]_DFFSE_Q_1_D_LUT2_F_I0_LUT3_I1_F_LUT4_F_I3_LUT3_F_I1_LUT3_I1_I2_LUT4_I3_I1_LUT4_F.I0
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.55  4.40 Source sound_bus.u_tms5220.tmp_k[4]_DFFSE_Q_1_D_LUT2_F_I0_LUT3_I1_F_LUT4_F_I3_LUT3_F_I1_LUT3_I1_I2_LUT4_I3_I1_LUT4_F.F
+Info:    routing  0.17  4.57 Net sound_bus.u_tms5220.tmp_k[4]_DFFSE_Q_1_D_LUT2_F_I0_LUT3_I1_F_LUT4_F_I3_LUT3_F_I1_LUT3_I1_I2[1] (49,15) -> (50,15)
+Info:                          Sink sound_bus.u_tms5220.tmp_k[4]_DFFSE_Q_1_D_LUT2_F_I0_LUT3_I1_F_LUT4_F_I3_LUT3_F_I1_LUT3_I1_I2_LUT4_I3.I1
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.57  5.14 Source sound_bus.u_tms5220.tmp_k[4]_DFFSE_Q_1_D_LUT2_F_I0_LUT3_I1_F_LUT4_F_I3_LUT3_F_I1_LUT3_I1_I2_LUT4_I3.F
+Info:    routing  0.38  5.51 Net sound_bus.u_tms5220.tmp_k[4]_DFFSE_Q_1_D_LUT2_F_I0_LUT3_I1_F_LUT4_F_I3_LUT3_F_I1_LUT3_I1_I2_LUT4_I3_F[3] (50,15) -> (50,17)
+Info:                          Sink sound_bus.u_tms5220.m_uv_zpar_LUT4_I1_I2_LUT4_I0_I2_LUT3_I2_F_ALU_SUM_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_SUM_ALU_SUM_I0_LUT4_F_I3_LUT4_F_1.I3
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.37  5.89 Source sound_bus.u_tms5220.m_uv_zpar_LUT4_I1_I2_LUT4_I0_I2_LUT3_I2_F_ALU_SUM_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_SUM_ALU_SUM_I0_LUT4_F_I3_LUT4_F_1.F
+Info:    routing  0.17  6.05 Net sound_bus.u_tms5220.m_uv_zpar_LUT4_I1_I2_LUT4_I0_I2_LUT3_I2_F_ALU_SUM_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_SUM_ALU_SUM_I0_LUT4_F_I3[3] (50,17) -> (50,17)
+Info:                          Sink sound_bus.u_tms5220.m_uv_zpar_LUT4_I1_I2_LUT4_I0_I2_LUT3_I2_F_ALU_SUM_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_SUM_ALU_SUM_I0_LUT4_F.I3
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.37  6.42 Source sound_bus.u_tms5220.m_uv_zpar_LUT4_I1_I2_LUT4_I0_I2_LUT3_I2_F_ALU_SUM_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_SUM_ALU_SUM_I0_LUT4_F.F
+Info:    routing  0.17  6.59 Net sound_bus.u_tms5220.m_uv_zpar_LUT4_I1_I2_LUT4_I0_I2_LUT3_I2_F_ALU_SUM_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_SUM_ALU_SUM_I0 (50,17) -> (50,17)
+Info:                          Sink sound_bus.u_tms5220.m_uv_zpar_LUT4_I1_I2_LUT4_I0_I2_LUT3_I2_F_ALU_SUM_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_SUM_ALU_SUM.I0
+Info:      logic  0.55  7.14 Source sound_bus.u_tms5220.m_uv_zpar_LUT4_I1_I2_LUT4_I0_I2_LUT3_I2_F_ALU_SUM_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_SUM_ALU_SUM.SUM
+Info:    routing  0.98  8.11 Net sound_bus.u_tms5220.m_uv_zpar_LUT4_I1_I2_LUT4_I0_I2_LUT3_I2_F_ALU_SUM_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_SUM[3] (50,17) -> (47,11)
+Info:                          Sink sound_bus.u_tms5220.m_uv_zpar_LUT4_I1_I2_LUT4_I0_I2_LUT3_I2_F_ALU_SUM_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_SUM_LUT3_I0_F_ALU_SUM_CIN_ALU_COUT_SUM_LUT4_F.I3
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.37  8.48 Source sound_bus.u_tms5220.m_uv_zpar_LUT4_I1_I2_LUT4_I0_I2_LUT3_I2_F_ALU_SUM_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_SUM_LUT3_I0_F_ALU_SUM_CIN_ALU_COUT_SUM_LUT4_F.F
+Info:    routing  0.17  8.65 Net sound_bus.u_tms5220.m_uv_zpar_LUT4_I1_I2_LUT4_I0_I2_LUT3_I2_F_ALU_SUM_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_CIN_ALU_COUT_SUM_LUT3_I0_F_ALU_SUM_CIN_ALU_COUT_SUM[3] (47,11) -> (47,10)
+Info:                          Sink sound_bus.u_tms5220.m_cur_pitch_DFFRE_Q_5_D_ALU_SUM_I0_LUT3_F_I2_LUT3_I2_I1_LUT3_I2_I1_LUT3_I2_I1_LUT3_F_I1_LUT3_I2_I1_LUT2_I1_F_LUT4_F.I3
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.37  9.02 Source sound_bus.u_tms5220.m_cur_pitch_DFFRE_Q_5_D_ALU_SUM_I0_LUT3_F_I2_LUT3_I2_I1_LUT3_I2_I1_LUT3_I2_I1_LUT3_F_I1_LUT3_I2_I1_LUT2_I1_F_LUT4_F.F
+Info:    routing  0.24  9.26 Net sound_bus.u_tms5220.m_cur_pitch_DFFRE_Q_5_D_ALU_SUM_I0_LUT3_F_I2_LUT3_I2_I1_LUT3_I2_I1_LUT3_I2_I1_LUT3_F_I1_LUT3_I2_I1_LUT2_I1_F[1] (47,10) -> (47,8)
+Info:                          Sink sound_bus.u_tms5220.m_cur_pitch_DFFRE_Q_5_D_ALU_SUM_I0_LUT3_F_I2_LUT3_I2_I1_LUT3_I2_I1_LUT3_I2_I1_LUT4_I3.I1
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.57  9.83 Source sound_bus.u_tms5220.m_cur_pitch_DFFRE_Q_5_D_ALU_SUM_I0_LUT3_F_I2_LUT3_I2_I1_LUT3_I2_I1_LUT3_I2_I1_LUT4_I3.F
+Info:    routing  0.55  10.37 Net sound_bus.u_tms5220.m_cur_pitch_DFFRE_Q_5_D_ALU_SUM_I0_LUT3_F_I2_LUT3_I2_I1_LUT3_I2_I1_LUT3_I2_I1_LUT4_I3_F (47,8) -> (49,7)
+Info:                          Sink sound_bus.u_tms5220.m_cur_energy_DFFRE_Q_10_D_ALU_SUM.I0
+Info:      logic  0.55  10.92 Source sound_bus.u_tms5220.m_cur_energy_DFFRE_Q_10_D_ALU_SUM.COUT
+Info:    routing  0.00  10.92 Net sound_bus.u_tms5220.m_cur_energy_DFFRE_Q_10_D_ALU_SUM_COUT (49,7) -> (49,7)
+Info:                          Sink sound_bus.u_tms5220.m_cur_energy_DFFRE_Q_9_D_ALU_SUM.CIN
+Info:                          Defined in:
+Info:                               /home/claude/port/src/tms5220_tang.v:375.72-375.99
+Info:                               /share/gowin/arith_map.v:57.7-63.5
+Info:                               /share/gowin/cells_sim.v:1033.25-1033.29
+Info:      logic  0.04  10.96 Source sound_bus.u_tms5220.m_cur_energy_DFFRE_Q_9_D_ALU_SUM.COUT
+Info:    routing  0.00  10.96 Net sound_bus.u_tms5220.m_cur_energy_DFFRE_Q_9_D_ALU_SUM_COUT (49,7) -> (49,7)
+Info:                          Sink sound_bus.u_tms5220.m_cur_energy_DFFRE_Q_8_D_ALU_SUM.CIN
+Info:                          Defined in:
+Info:                               /home/claude/port/src/tms5220_tang.v:375.72-375.99
+Info:                               /share/gowin/arith_map.v:57.7-63.5
+Info:                               /share/gowin/cells_sim.v:1033.25-1033.29
+Info:      logic  0.04  10.99 Source sound_bus.u_tms5220.m_cur_energy_DFFRE_Q_8_D_ALU_SUM.COUT
+Info:    routing  0.00  10.99 Net sound_bus.u_tms5220.m_cur_energy_DFFRE_Q_8_D_ALU_SUM_COUT (49,7) -> (49,7)
+Info:                          Sink sound_bus.u_tms5220.m_cur_energy_DFFRE_Q_7_D_ALU_SUM.CIN
+Info:                          Defined in:
+Info:                               /home/claude/port/src/tms5220_tang.v:375.72-375.99
+Info:                               /share/gowin/arith_map.v:57.7-63.5
+Info:                               /share/gowin/cells_sim.v:1033.25-1033.29
+Info:      logic  0.04  11.03 Source sound_bus.u_tms5220.m_cur_energy_DFFRE_Q_7_D_ALU_SUM.COUT
+Info:    routing  0.00  11.03 Net sound_bus.u_tms5220.m_cur_energy_DFFRE_Q_7_D_ALU_SUM_COUT (49,7) -> (50,7)
+Info:                          Sink sound_bus.u_tms5220.m_cur_energy_DFFRE_Q_6_D_ALU_SUM.CIN
+Info:                          Defined in:
+Info:                               /home/claude/port/src/tms5220_tang.v:375.72-375.99
+Info:                               /share/gowin/arith_map.v:57.7-63.5
+Info:                               /share/gowin/cells_sim.v:1033.25-1033.29
+Info:      logic  0.04  11.06 Source sound_bus.u_tms5220.m_cur_energy_DFFRE_Q_6_D_ALU_SUM.COUT
+Info:    routing  0.00  11.06 Net sound_bus.u_tms5220.m_cur_energy_DFFRE_Q_6_D_ALU_SUM_COUT (50,7) -> (50,7)
+Info:                          Sink sound_bus.u_tms5220.m_cur_energy_DFFRE_Q_5_D_ALU_SUM.CIN
+Info:                          Defined in:
+Info:                               /home/claude/port/src/tms5220_tang.v:375.72-375.99
+Info:                               /share/gowin/arith_map.v:57.7-63.5
+Info:                               /share/gowin/cells_sim.v:1033.25-1033.29
+Info:      logic  0.04  11.10 Source sound_bus.u_tms5220.m_cur_energy_DFFRE_Q_5_D_ALU_SUM.COUT
+Info:    routing  0.00  11.10 Net sound_bus.u_tms5220.m_cur_energy_DFFRE_Q_5_D_ALU_SUM_COUT (50,7) -> (50,7)
+Info:                          Sink sound_bus.u_tms5220.m_cur_energy_DFFRE_Q_4_D_ALU_SUM.CIN
+Info:                          Defined in:
+Info:                               /home/claude/port/src/tms5220_tang.v:375.72-375.99
+Info:                               /share/gowin/arith_map.v:57.7-63.5
+Info:                               /share/gowin/cells_sim.v:1033.25-1033.29
+Info:      logic  0.04  11.13 Source sound_bus.u_tms5220.m_cur_energy_DFFRE_Q_4_D_ALU_SUM.COUT
+Info:    routing  0.00  11.13 Net sound_bus.u_tms5220.m_cur_energy_DFFRE_Q_4_D_ALU_SUM_COUT (50,7) -> (50,7)
+Info:                          Sink sound_bus.u_tms5220.m_cur_energy_DFFRE_Q_3_D_ALU_SUM.CIN
+Info:                          Defined in:
+Info:                               /home/claude/port/src/tms5220_tang.v:375.72-375.99
+Info:                               /share/gowin/arith_map.v:57.7-63.5
+Info:                               /share/gowin/cells_sim.v:1033.25-1033.29
+Info:      logic  0.04  11.17 Source sound_bus.u_tms5220.m_cur_energy_DFFRE_Q_3_D_ALU_SUM.COUT
+Info:    routing  0.00  11.17 Net sound_bus.u_tms5220.m_cur_energy_DFFRE_Q_3_D_ALU_SUM_COUT (50,7) -> (50,7)
+Info:                          Sink sound_bus.u_tms5220.m_cur_energy_DFFRE_Q_2_D_ALU_SUM.CIN
+Info:                          Defined in:
+Info:                               /home/claude/port/src/tms5220_tang.v:375.72-375.99
+Info:                               /share/gowin/arith_map.v:57.7-63.5
+Info:                               /share/gowin/cells_sim.v:1033.25-1033.29
+Info:      logic  0.04  11.20 Source sound_bus.u_tms5220.m_cur_energy_DFFRE_Q_2_D_ALU_SUM.COUT
+Info:    routing  0.00  11.20 Net sound_bus.u_tms5220.m_cur_energy_DFFRE_Q_2_D_ALU_SUM_COUT (50,7) -> (50,7)
+Info:                          Sink sound_bus.u_tms5220.m_cur_energy_DFFRE_Q_1_D_ALU_SUM.CIN
+Info:                          Defined in:
+Info:                               /home/claude/port/src/tms5220_tang.v:375.72-375.99
+Info:                               /share/gowin/arith_map.v:57.7-63.5
+Info:                               /share/gowin/cells_sim.v:1033.25-1033.29
+Info:      logic  0.04  11.24 Source sound_bus.u_tms5220.m_cur_energy_DFFRE_Q_1_D_ALU_SUM.COUT
+Info:    routing  0.00  11.24 Net sound_bus.u_tms5220.m_cur_energy_DFFRE_Q_1_D_ALU_SUM_COUT (50,7) -> (51,7)
+Info:                          Sink sound_bus.u_tms5220.m_cur_energy_DFFRE_Q_D_ALU_SUM.CIN
+Info:                          Defined in:
+Info:                               /home/claude/port/src/tms5220_tang.v:375.72-375.99
+Info:                               /share/gowin/arith_map.v:57.7-63.5
+Info:                               /share/gowin/cells_sim.v:1033.25-1033.29
+Info:      logic  0.47  11.71 Source sound_bus.u_tms5220.m_cur_energy_DFFRE_Q_D_ALU_SUM.SUM
+Info:    routing  0.00  11.71 Net sound_bus.u_tms5220.m_cur_energy_DFFRE_Q_D (51,7) -> (51,7)
+Info:                          Sink sound_bus.u_tms5220.m_cur_energy_DFFRE_Q.D
+Info:      setup  0.04  11.74 Source sound_bus.u_tms5220.m_cur_energy_DFFRE_Q.D
+Info: 6.60 ns logic, 5.14 ns routing
+
+Info: Critical path report for cross-domain path 'posedge audio_rom.clk' -> 'posedge clk_pixel':
+Info:       type curr  total name
+Info:   clk-to-q  0.23  0.23 Source ioctl_addr_DFFRE_Q_3.Q
+Info:    routing  0.40  0.63 Net ioctl_addr[18] (25,21) -> (26,21)
+Info:                          Sink u_video.prog_s0_DFFS_Q_1_D_ALU_SUM.I1
+Info:                          Defined in:
+Info:                               /home/claude/port/src/nanosys2.sv:259.13-259.23
+Info:      logic  0.57  1.20 Source u_video.prog_s0_DFFS_Q_1_D_ALU_SUM.COUT
+Info:    routing  0.00  1.20 Net u_video.prog_s0_DFFS_Q_1_D_ALU_SUM_COUT (26,21) -> (26,21)
+Info:                          Sink u_video.prog_s0_DFFR_Q_1_D_ALU_SUM.CIN
+Info:                          Defined in:
+Info:                               /home/claude/port/src/nanosys2.sv:887.51-887.75
+Info:                               /share/gowin/arith_map.v:57.7-63.5
+Info:                               /share/gowin/cells_sim.v:1033.25-1033.29
+Info:      logic  0.04  1.24 Source u_video.prog_s0_DFFR_Q_1_D_ALU_SUM.COUT
+Info:    routing  0.00  1.24 Net u_video.prog_s0_DFFR_Q_1_D_ALU_SUM_COUT (26,21) -> (26,21)
+Info:                          Sink u_video.prog_s0_DFFR_Q_D_ALU_SUM.CIN
+Info:                          Defined in:
+Info:                               /home/claude/port/src/nanosys2.sv:887.51-887.75
+Info:                               /share/gowin/arith_map.v:57.7-63.5
+Info:                               /share/gowin/cells_sim.v:1033.25-1033.29
+Info:      logic  0.04  1.27 Source u_video.prog_s0_DFFR_Q_D_ALU_SUM.COUT
+Info:    routing  0.00  1.27 Net u_video.prog_s0_DFFR_Q_D_ALU_SUM_COUT (26,21) -> (27,21)
+Info:                          Sink u_video.prog_s0_DFFS_Q_D_ALU_SUM.CIN
+Info:                          Defined in:
+Info:                               /home/claude/port/src/nanosys2.sv:887.51-887.75
+Info:                               /share/gowin/arith_map.v:57.7-63.5
+Info:                               /share/gowin/cells_sim.v:1033.25-1033.29
+Info:      logic  0.47  1.74 Source u_video.prog_s0_DFFS_Q_D_ALU_SUM.SUM
+Info:    routing  0.00  1.74 Net u_video.prog_s0_DFFS_Q_D (27,21) -> (27,21)
+Info:                          Sink u_video.prog_s0_DFFS_Q.D
+Info:      setup  0.04  1.78 Source u_video.prog_s0_DFFS_Q.D
+Info: 1.37 ns logic, 0.40 ns routing
+
+Info: Max frequency for clock     'clk_pixel': 90.50 MHz (PASS at 33.00 MHz)
+Info: Max frequency for clock 'audio_rom.clk': 85.16 MHz (PASS at 33.00 MHz)
+
+Info: Max delay posedge audio_rom.clk -> posedge clk_pixel: 1.78 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 11 endpoint(s)
+Info:          + represents [1,11) endpoint(s)
+Info: [ 18561,  19127) |*+
+Info: [ 19127,  19693) |*+
+Info: [ 19693,  20259) |+
+Info: [ 20259,  20825) |+
+Info: [ 20825,  21391) |+
+Info: [ 21391,  21957) |+
+Info: [ 21957,  22523) |**+
+Info: [ 22523,  23089) |****+
+Info: [ 23089,  23655) |*************** 
+Info: [ 23655,  24221) |*************************+
+Info: [ 24221,  24787) |*********************+
+Info: [ 24787,  25353) |*************** 
+Info: [ 25353,  25919) |*****************+
+Info: [ 25919,  26485) |*********************+
+Info: [ 26485,  27051) |**********************************************+
+Info: [ 27051,  27617) |************************************+
+Info: [ 27617,  28183) |*********************************************+
+Info: [ 28183,  28749) |************************************************************ 
+Info: [ 28749,  29315) |****************************************************+
+Info: [ 29315,  29881) |*******************+
+
+Info: Program finished normally.
