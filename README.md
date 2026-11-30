@@ -10,6 +10,8 @@ HDMI output with sound plus the on-board speaker amplifier.
 
 <img src="Paperboy-cab.jpg" alt="Paperboy cabinet" />
 
+The Paperboy arcade PCB:
+
 <img src="Paperboy-pcb.jpg" alt="Paperboy PCB" />
 
 ## Quick start
