@@ -49,6 +49,12 @@ module nanosys2(
     output        hp_din,
     output        pa_en,
 
+    // UzeTang Board (from NanoDeco): RCA audio jacks and the USER button
+    output        rca_l,        // 1-bit sigma-delta DAC, left RCA (pin 52)
+    output        rca_r,        // same signal, right RCA (pin 53)
+    input         btn_user,     // high when pressed (UzeTang Board, pin 72)
+    input         btn_s1,       // the Tang's own S1 button (pin 88), high when pressed
+
     // Embedded SDRAM
     output        O_sdram_clk,
     output        O_sdram_cke,
@@ -142,6 +148,21 @@ reg [23:0] probe_base;
 reg        probing;
 reg [11:0] pad_l;
 reg  [8:0] hold_cnt;
+// USER button on the UzeTang Board, or S1 on the Tang itself: back to the menu (as NanoDeco).
+// Synchronised, and accepted once it reads pressed at 5 pad scans in a row (16-20 ms).
+reg  [2:0] btn_s = 3'd0;
+reg  [2:0] btn_cnt = 3'd0;
+reg        btn_menu = 1'b0, btn_strb_l = 1'b0;
+always @(posedge clk_sys) begin
+    btn_s      <= { btn_s[1:0], btn_user | btn_s1 };
+    btn_strb_l <= joy1_strb;
+    btn_menu   <= 1'b0;
+    if( !btn_s[2] ) btn_cnt <= 3'd0;
+    else if( joy1_strb & ~btn_strb_l && btn_cnt != 3'd5 ) begin
+        btn_cnt <= btn_cnt + 3'd1;
+        if( btn_cnt == 3'd4 ) btn_menu <= 1'b1;
+    end
+end
 reg [11:0] wait_cnt;
 reg        strb_l;
 reg        ld_start;
@@ -242,7 +263,7 @@ always @(posedge clk_sys) begin
                 strb_l <= joy1_strb;
                 if( !(pads[2] & pads[3]) ) hold_cnt <= 0;
                 else if( joy1_strb & ~strb_l ) hold_cnt <= hold_cnt + 9'd1;
-                if( hold_cnt == 9'd500 ) begin
+                if( hold_cnt == 9'd500 || btn_menu ) begin
                     hold_cnt <= 0;
                     st       <= ST_MENU;
                 end
@@ -836,6 +857,13 @@ sys2_audio_mix_tang u_audio_mix (     // the core's sys2_audio_mix, one time-sha
 
 wire signed [16:0] mono_sum = audio_l + audio_r;
 wire signed [15:0] audio_mono = mono_sum[16:1];
+
+// UzeTang Board RCA jacks (NanoDeco's DAC): first-order sigma-delta at clk_sys, the same mono
+// mix on both pins (System 2 boards are mono; the board's RC filters do the rest)
+reg [16:0] sd_acc = 17'd0;
+always @(posedge clk_sys) sd_acc <= { 1'b0, sd_acc[15:0] } + { 1'b0, ~audio_mono[15], audio_mono[14:0] };
+assign rca_l = sd_acc[16];
+assign rca_r = sd_acc[16];
 
 // ---------------------------------------------------------------------------
 // Video renderer

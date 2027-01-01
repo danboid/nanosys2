@@ -68,3 +68,15 @@ IO_LOC "hp_ws" 55;
 IO_PORT "hp_ws" IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=8;
 IO_LOC "hp_bck" 56;
 IO_PORT "hp_bck" IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=8;
+
+// UzeTang Board: RCA audio (1-bit sigma-delta DACs, left 52 / right 53)
+IO_LOC "rca_l" 52;
+IO_PORT "rca_l" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8;
+IO_LOC "rca_r" 53;
+IO_PORT "rca_r" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8;
+// UzeTang Board USER button (high when pressed, 10k pull-down on the board;
+// internal pull-down for a bare Tang) and the Tang's S1 button
+IO_LOC "btn_user" 72;
+IO_PORT "btn_user" IO_TYPE=LVCMOS33 PULL_MODE=DOWN;
+IO_LOC "btn_s1" 88;
+IO_PORT "btn_s1" IO_TYPE=LVCMOS33 PULL_MODE=DOWN;

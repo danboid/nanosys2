@@ -5,8 +5,8 @@ NanoSys2 is a port of RetroShrimp's
 to the Sipeed Tang Nano 20K, playing **Paperboy**, **720 Degrees**, **APB**,
 **Super Sprint** and **Championship Sprint**. It uses the board layer of
 [NanoDeco](https://github.com/danboid/nanodeco): the same SNES controller pins,
-the same menu, ROMs loaded from the on-board SPI flash, and HDMI output with sound plus
-the on-board speaker amplifier.
+the same menu, ROMs loaded from the on-board SPI flash, and HDMI output with sound,
+the on-board speaker amplifier, and the UzeTang Board's RCA audio jacks and USER button.
 
 NanoSys2 uses the integrated flash memory of the Nano so no micro SD card is required.
 
@@ -55,7 +55,8 @@ MRAs' names and CRCs). Any you don't have are simply left out of the menu.
    ```
 
 The menu lists the games it finds. UP/DOWN choose, A or START loads (about 2.5
-seconds), SELECT + START held for 2 seconds returns to the menu.
+seconds). SELECT + START held for 2 seconds, or the UzeTang Board's USER button
+(or S1 on the Tang), returns to the menu.
 
 ## Controls
 
@@ -64,7 +65,7 @@ nanosys2 has been tested using a [SNES controller connector wired to a Nano on a
 It is intended to be run using a [UzeTang PCB](https://github.com/danboid/UzeTang/tree/main/PCB), currently in testing.
 
 On every game: SELECT = coin, L + R held = the board's self-test switch,
-SELECT + START for 2 s = back to the menu.
+SELECT + START for 2 s, or the USER button = back to the menu.
 
 Paperboy, 720 and APB have one set of controls (players take turns), so both
 pads drive it. On the Sprints each pad drives its own car (Super Sprint's third
@@ -95,8 +96,11 @@ SDRAM, which this version doesn't have.
 
 Pins are NanoDeco's: SNES pad 1 strobe 28, clock 27, data 25; pad 2 strobe 29,
 clock 26, data 30; HDMI on the on-board connector; MAX98357A amplifier PA_EN 51,
-DIN 54, WS 55, BCK 56; LEDs 15-20. Both pads' strobe and clock pins carry the
-same signals (one scanner reads both pads).
+DIN 54, WS 55, BCK 56; LEDs 15-20. UzeTang Board: RCA audio left 52 and right
+53 (a first-order sigma-delta DAC carrying the same mono mix on both, as in
+NanoDeco), USER button 72; the Tang's S1 button (88) also returns to the menu.
+Both pads' strobe and clock pins carry the same signals (one scanner reads both
+pads).
 
 Flash layout: bitstream at 0 (under 1 MB), game images from 0x100000. Each image
 starts on a 4 KB boundary; see `src/flash_loader.v` for the format.
@@ -193,7 +197,7 @@ and less than a fifth of its block RAM, so:
   `*-eeprom.bin` file the MRAs ask for. `mkflash.py` then uses a blank EEPROM: the
   game runs, but its high-score table shows junk (MAME does the same with a blank
   EEPROM). A zip from a newer MAME set, which has the file, avoids this.
-* Small things: there is no analog CRT output, and the speaker gets the mono
+* Small things: there is no analog CRT output, and the speaker and both RCA jacks get the mono
   sum of the stereo mix.
 
 ### Changes to the core's own files
@@ -223,8 +227,8 @@ Open-source flow (`build/build_oss.sh`), nextpnr's report:
 | Resource | Used | Available | Use |
 |---|---|---|---|
 | LUT4 positions (logic, plus those taken by ALUs and LUT RAM) | 17,092 | 20,736 | 82% |
-| of which ALU (carry chain) cells | 4,904 | | |
-| Flip-flops | 6,836 | 15,552 | 43% |
+| of which ALU (carry chain) cells | 4,934 | | |
+| Flip-flops | 6,861 | 15,552 | 44% |
 | LUT RAM (RAM16SDP4) | 57 | 648 | 9% |
 | Block RAM | 46 | 46 | 100% |
 | Multipliers 18x18 / 9x9 | 15 / 0 | 48 / 96 | |
@@ -234,8 +238,8 @@ Timing (nextpnr, every clock constrained to 33 MHz):
 
 | Clock | Needs | Achieves |
 |---|---|---|
-| system (game, SDRAM) | 32.4 MHz | 85.2 MHz |
-| HDMI pixel | 25.2 MHz | 90.5 MHz |
+| system (game, SDRAM) | 32.4 MHz | 70.4 MHz |
+| HDMI pixel | 25.2 MHz | 124.3 MHz |
 
 The prebuilt bitstream used placer seed 2. Adding the four games took the design
 to 91% and nextpnr could not place it (it manages about 82%). Getting it back
@@ -254,7 +258,7 @@ sound RAM and EEPROM, the two caches with their tags, and the menu text and font
 Open-source flow, with native tools or the YoWASP Python packages:
 
 ```sh
-pip install yowasp-yosys yowasp-nextpnr-himbaechel-gowin
+pip install yowasp-yosys==0.71.0.0.post1285 yowasp-nextpnr-himbaechel-gowin   # Yosys 0.72 crashes on this design
 pip install --no-deps apycula==0.35       # for tools/gowin_pack_bank33.py (NanoDeco/UzeTang)
 build/build_oss.sh                        # -> build/work/nanosys2.fs
 ```

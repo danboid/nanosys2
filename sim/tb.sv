@@ -33,6 +33,7 @@ nanosys2 dut(
     .flash_spi_cs_n(fcs), .flash_spi_clk(fclk), .flash_spi_mosi(fmosi), .flash_spi_miso(fmiso),
     .flash_spi_wp_n(fwp), .flash_spi_hold_n(fhold), .led(led),
     .hp_bck(hp_bck), .hp_ws(hp_ws), .hp_din(hp_din), .pa_en(pa_en),
+    .rca_l(), .rca_r(), .btn_user(1'b0), .btn_s1(1'b0),
     .O_sdram_clk(sdram_clk), .O_sdram_cke(cke), .O_sdram_cs_n(ncs), .O_sdram_cas_n(ncas),
     .O_sdram_ras_n(nras), .O_sdram_wen_n(nwe), .IO_sdram_dq(dq), .O_sdram_addr(sa),
     .O_sdram_ba(sba), .O_sdram_dqm(dqm));
