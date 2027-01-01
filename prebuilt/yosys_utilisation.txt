@@ -5,38 +5,38 @@
 
         +----------Local Count, excluding submodules.
         | 
-    17968 wires
-    40206 wire bits
-    17968 public wires
-    40206 public wire bits
-       32 ports
-       86 port bits
-    22633 cells
+    18065 wires
+    40299 wire bits
+    18065 public wires
+    40299 public wire bits
+       36 ports
+       90 port bits
+    22660 cells
       115   $scopeinfo
-     4076   ALU
+     4104   ALU
         1   CLKDIV
-      451   DFF
+      472   DFF
        34   DFFC
       554   DFFCE
      2629   DFFE
        16   DFFN
         3   DFFP
        27   DFFPE
-      391   DFFR
-     2077   DFFRE
+      392   DFFR
+     2080   DFFRE
        50   DFFS
       262   DFFSE
        20   DPB
        17   DPX9B
         1   GND
-        4   IBUF
+        6   IBUF
        32   IOBUF
-      172   LUT1
-     2626   LUT2
-     4079   LUT3
-     4855   LUT4
+      175   LUT1
+     2597   LUT2
+     4077   LUT3
+     4853   LUT4
        15   MULT18X18
-       50   OBUF
+       52   OBUF
         3   OSER10
        57   RAM16SDP4
         2   SDPX9B
